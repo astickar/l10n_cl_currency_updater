@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="l10n_cl_currency_updater.CurrencySystray">
+        <div class="o_nav_entry d-flex align-items-center px-2 gap-2 text-nowrap"
+             title="Últimas tasas registradas (clic para refrescar)"
+             t-on-click="loadRates"
+             style="cursor: pointer; font-size: 0.85rem;">
+            <span class="badge rounded-pill text-bg-light border">
+                <strong>UF:</strong> $<t t-esc="state.uf"/>
+            </span>
+            <span class="badge rounded-pill text-bg-light border">
+                <strong>USD:</strong> $<t t-esc="state.usd"/>
+            </span>
+        </div>
+    </t>
+</templates>
