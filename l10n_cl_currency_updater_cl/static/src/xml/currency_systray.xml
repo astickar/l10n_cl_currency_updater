@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates xml:space="preserve">
-    <t t-name="l10n_cl_currency_updater.CurrencySystray">
+    <t t-name="l10n_cl_currency_updater_cl.CurrencySystray">
         <div class="o_nav_entry d-flex align-items-center px-2 gap-2 text-nowrap"
              title="Últimas tasas registradas (clic para refrescar)"
              t-on-click="loadRates"

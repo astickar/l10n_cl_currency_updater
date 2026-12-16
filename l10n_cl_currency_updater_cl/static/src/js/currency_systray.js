@@ -5,7 +5,7 @@ import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 
 export class CurrencySystray extends Component {
-    static template = "l10n_cl_currency_updater.CurrencySystray";
+    static template = "l10n_cl_currency_updater_cl.CurrencySystray";
 
     setup() {
         this.orm = useService("orm");

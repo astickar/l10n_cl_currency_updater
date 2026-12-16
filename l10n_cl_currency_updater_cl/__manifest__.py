@@ -10,8 +10,8 @@
     ],
     'assets': {
         'web.assets_backend': [
-            'l10n_cl_currency_updater/static/src/js/currency_systray.js',
-            'l10n_cl_currency_updater/static/src/xml/currency_systray.xml',
+            'l10n_cl_currency_updater_cl/static/src/js/currency_systray.js',
+            'l10n_cl_currency_updater_cl/static/src/xml/currency_systray.xml',
         ],
     },
     'installable': True,

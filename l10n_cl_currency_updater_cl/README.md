@@ -1,4 +1,4 @@
-# l10n_cl_currency_updater
+# l10n_cl_currency_updater_cl
 
 ## Actualización Automática UF y Dólar (Chile)
 
@@ -6,7 +6,7 @@
 
 Se debe cargar el módulo completo en el directorio de addons y otorgar los permisos correspondientes.
 
-chown -R odoo-user:odoo-user l10n_cl_currency_updater
+chown -R odoo-user:odoo-user l10n_cl_currency_updater_cl
 
 Además se deben crear 2 variables qeu se usarán para las API de Banco central y de calculadora UF
 
